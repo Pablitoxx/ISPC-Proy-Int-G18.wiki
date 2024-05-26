@@ -2,9 +2,49 @@
 Basándose en los requerimientos funcionales del proyecto y aplicando la legislación revisada en la cursada crear un enlace en la Wiki llamado Ética detallando el siguiente contenido:
 
 1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.
+ 
+   En este caso, el grupo conforma la Conformación de una Sociedad Anónima. Comenzamos definiendo la sociedad.  
+   Nombre de la Empresa: "Tecno Solutions S.A." Se trata de una Sociedad Anónima (S.A.), una entidad legal con capital dividido en acciones.
+   Siendo en este caso 4 socios, acordamos una distribución equitativa de acciones para el capital inicial. 
+   Con respecto a la Estructura Organizativa, contamos con una Asamblea de Accionistas: Órgano supremo de la sociedad, donde los accionistas ejercen sus 
+   derechos. Dentro del Directorio contamos con:
+   Presidente: Pablo Ocaño, Vicepresidente: Fernando Pajón, Directores: Ignacio Bresannini y Soledad Caudana, CEO: Nombrado por el Directorio para la 
+   gestión diaria. En este caso, el CEO es Pablo Ocaño.
+   Con respecto a los Empleados, la contratación de personal adicional según las necesidades del proyecto, bajo las normativas del Derecho Laboral 
+   argentino.
+
+   A la hora de contar con Contrato de Prestación de Servicios siempre se detallarán las siguientes cláusulas para evitar cualquier tipo de 
+   inconvenientes:
+  * Objeto del Contrato: El Prestador se compromete a desarrollar el software específico detallado en el Anexo I de este contrato, cumpliendo con los 
+  requisitos técnicos y funcionales establecidos por La Empresa.
+  * Plazos de Entrega: El Prestador se compromete a entregar el producto final en los plazos establecidos.
+  * Obligaciones del Prestador: Cumplir con los estándares de calidad y especificaciones técnicas. Mantener informada a La Empresa sobre el progreso del 
+  proyecto mediante informes quincenales.
+  * Confidencialidad: El Prestador se compromete a mantener estricta confidencialidad sobre toda la información proporcionada por La Empresa y a no 
+  divulgarla a terceros sin consentimiento previo y por escrito de La Empresa. Esta obligación perdura aún después de la finalización del contrato.
+  * Propiedad Intelectual: Todos los derechos sobre el software desarrollado en virtud de este contrato serán de exclusiva propiedad de La Empresa, 
+  incluyendo códigos fuente, documentación y otros materiales relacionados.
+  * Fuerza Mayor: Ninguna de las partes será responsable por los retrasos o incumplimientos debidos a causas de fuerza mayor, tales como desastres 
+  naturales, actos gubernamentales, huelgas, etc.
+  * Modificaciones del Contrato: Cualquier modificación al presente contrato deberá realizarse por escrito y ser firmada por ambas partes.
 
 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 
+   Deben matricularse todos los profesionales de Ciencias Informáticas que deseen ejercer en la provincia de Córdoba deben estar matriculados en el 
+   CPCIPC según lo establece la Ley Nro. 7.642.
+   Procedimiento: La matrícula se obtiene registrándose en el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba. Los requisitos y 
+   el procedimiento de registro están en función de lo estipulado por la Ley Nro. 7.642 y sus modificatorias.
+   La solicitud de matrícula debe ser presentada ante el Consejo Directivo del CPCIPC, que evaluará y otorgará la matrícula a los solicitantes (artículo 
+   28).
+   El CPCIPC también es responsable de:
+   Regulación y Control: Asegurar que los profesionales cumplan con los estándares éticos y normativos, así como con las obligaciones legales (artículo 2 
+   y artículo 3).
+   Apoyo y Asesoramiento: Brindar apoyo a organizaciones y colaborar en la formación y actualización profesional (artículo 2).
+   Resumen de las Cláusulas Importantes
+   Inscripción y Matrícula: Requisitos para la inscripción y mantenimiento de la matrícula (artículos 6 y 9 bis).
+   Derechos y Deberes de los Miembros: Participación en asambleas, derecho a voto y funciones específicas de los roles directivos (artículos 21 a 25).
+   Sanciones y Disciplina: Procedimientos para el cese de membresía y sanciones por ejercicio ilegal de la profesión (artículo 9 y artículo 36).
+ 
 3. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
 
    En caso de que un integrante del grupo de trabajo no se encuentre matriculado, según el Consejo de Ciencias Informáticas de la provincia de Córdoba, 
