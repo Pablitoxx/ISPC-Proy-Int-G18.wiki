@@ -28,6 +28,8 @@ Por otra parte, respecto de la legislación de la provincia de Córdoba, la ley 
 
 6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
 
+A nivel nacional en Argentina, la Ley de Protección de Datos Personales N° 25.326 brinda un marco legal para la protección de datos y establece las obligaciones de seguridad que deben cumplir las bases de datos. Si una base de datos es adulterada externamente, esta ley respalda a la empresa y permite tomar acciones legales contra los responsables del delito de acceso ilegítimo o adulteración de datos. Además, el Código Penal Argentino en su Título VII - Delitos contra la propiedad, incluye artículos que penalizan la alteración, el acceso sin autorización y la interferencia en sistemas informáticos y bases de datos.
+
 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
 
 8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
