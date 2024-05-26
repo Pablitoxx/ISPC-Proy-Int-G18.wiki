@@ -84,9 +84,22 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
    bases de datos.
 
 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
+La negligencia de los programadores puede ser tratada bajo la Ley de Defensa del Consumidor (Ley 24.240) y el Código Civil y Comercial de la Nación. Los pasos a seguir incluyen:
+
+Revisión del Contrato: Verificar las cláusulas de responsabilidad profesional en los contratos con los clientes.
+Reclamo del Cliente: El cliente puede presentar un reclamo formal ante la empresa.
+Resolución Administrativa: Si no se resuelve, el cliente puede acudir a la Dirección Nacional de Defensa del Consumidor para una mediación.
+Acciones Judiciales: El cliente puede demandar judicialmente a la empresa por daños y perjuicios causados por la negligencia.
 
 8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
  
+Cuando un cliente decide reemplazar el sistema, es muy importante que se actúe de manera ética, siguiendo los siguientes principios:
+
+Transparencia: Mantener una comunicación abierta y honesta con el cliente sobre los motivos del cambio.
+Soporte de Transición: Ofrecer asistencia durante la transición al nuevo proveedor para asegurar una transferencia de datos sin problemas.
+Respeto a la Competencia: No hablar negativamente del nuevo proveedor ni tratar de sabotear la implementación del nuevo sistema.
+Cumplimiento de Obligaciones: Cumplir con todas las obligaciones contractuales hasta el final del acuerdo, incluyendo la entrega de documentación y códigos relevantes.
+Confidencialidad: Respetar la confidencialidad de la información del cliente y del nuevo proveedor.
 
 
 
