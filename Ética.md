@@ -1,7 +1,7 @@
 
 Basándose en los requerimientos funcionales del proyecto y aplicando la legislación revisada en la cursada crear un enlace en la Wiki llamado Ética detallando el siguiente contenido:
 
-**1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.**
+### **1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.**
  
    En este caso, el grupo conforma la Conformación de una Sociedad Anónima. Comenzamos definiendo la sociedad.  
    Nombre de la Empresa: "Tecno Solutions S.A." Se trata de una Sociedad Anónima (S.A.), una entidad legal con capital dividido en acciones.
@@ -28,7 +28,7 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
   naturales, actos gubernamentales, huelgas, etc.
   * Modificaciones del Contrato: Cualquier modificación al presente contrato deberá realizarse por escrito y ser firmada por ambas partes.
 
-**2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.**
+### **2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.**
 
    Deben matricularse todos los profesionales de Ciencias Informáticas que deseen ejercer en la provincia de Córdoba deben estar matriculados en el 
    CPCIPC según lo establece la Ley Nro. 7.642.
@@ -45,12 +45,12 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
    Derechos y Deberes de los Miembros: Participación en asambleas, derecho a voto y funciones específicas de los roles directivos (artículos 21 a 25).
    Sanciones y Disciplina: Procedimientos para el cese de membresía y sanciones por ejercicio ilegal de la profesión (artículo 9 y artículo 36).
  
-**3. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.**
+### **3. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.**
 
    En caso de que un integrante del grupo de trabajo no se encuentre matriculado, según el Consejo de Ciencias Informáticas de la provincia de Córdoba, 
    será penado con multas entre diez (10) y quinientas (500) veces el valor del derecho a la inscripción a la misma.
 
-**4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.**
+### **4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.**
 
    Los demás integrantes deberían recabar toda la información que tengan disponible sobre la filtración de la BD. 
    Si se rigen por el Consejo de Ciencias Informáticas de la provincia de Córdoba, deberán presentar la evidencia y realizar la denuncia. El tribunal 
@@ -60,8 +60,7 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
    Si lo deciden denunciar penalmente, debido a que infringe la ley de protección de datos según el artículo 157 bis, podría recibir una pena de un mes a 
    dos años de prisión.
 
-**5. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación 
-   de la Provincia de Córdoba y el Código Penal Argentino.**
+### **5. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.**
 
    A nivel nacional la Ley 11.723, que regula la Propiedad Intelectual, establece en su artículo 1° que los titulares del derecho de propiedad de 
    programas informáticos son las personas físicas o jurídicas para las cuales los empleados contratados han creado el programa en el ejercicio de sus 
@@ -76,7 +75,7 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
    colaborativa para fines personales por lo que el Tribunal Arbitral y de Disciplina del Consejo podría evaluar el asunto e imponer una sanción si 
    correspondiere.  
 
-**6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.**
+### **6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.**
 
    A nivel nacional, la Ley de Protección de Datos Personales N° 25.326 brinda un marco legal para la protección de datos y establece las obligaciones de 
    seguridad que deben cumplir las bases de datos. Si una base de datos es adulterada externamente, esta ley respalda a la empresa y permite tomar 
@@ -84,7 +83,7 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
    Delitos contra la propiedad, incluye artículos que penalizan la alteración, el acceso sin autorización y la interferencia en sistemas informáticos y 
    bases de datos.
 
-**7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.**
+### **7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.**
 
    La negligencia de los programadores puede ser tratada bajo la Ley de Defensa del Consumidor (Ley 24.240) y el Código Civil y Comercial de la Nación.
    
@@ -94,7 +93,7 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
    Resolución Administrativa: Si no se resuelve, el cliente puede acudir a la Dirección Nacional de Defensa del Consumidor para una mediación.
    Acciones Judiciales: El cliente puede demandar judicialmente a la empresa por daños y perjuicios causados por la negligencia.
 
-**8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
+### **8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
  
    Cuando un cliente decide reemplazar el sistema, es muy importante que se actúe de manera ética, siguiendo los siguientes principios:
 
@@ -104,6 +103,22 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
    Cumplimiento de Obligaciones: Cumplir con todas las obligaciones contractuales hasta el final del acuerdo, incluyendo la entrega de documentación y 
    códigos relevantes.
    Confidencialidad: Respetar la confidencialidad de la información del cliente y del nuevo proveedor.
+
+
+***EVIDENCIA 3***
+
+
+### **9. Enumerar los pasos para el programa sea parte del Registro Nacional de software.**
+
+### **10. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
+
+### **11. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+
+### **12. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+
+### **13. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
+
+### **14. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
 
 
 
