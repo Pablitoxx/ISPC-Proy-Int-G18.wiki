@@ -152,6 +152,13 @@ En el caso de que los datos de una base de datos sean adulterados de manera exte
 
 ### **13. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
 
+Las medidas de seguridad pueden incluir, entre otras, el cifrado de los datos personales, la capacidad de garantizar la confidencialidad, integridad, disponibilidad y resiliencia permanentes de los sistemas y servicios de tratamiento, la capacidad de restaurar la disponibilidad y el acceso a los datos personales de manera oportuna en caso de un incidente físico o técnico, y un proceso para probar, evaluar y valorar regularmente la eficacia de las medidas técnicas y organizativas para garantizar la seguridad del tratamiento.
+
+Estas medidas de seguridad deben ser proporcionales al riesgo presentado por el tratamiento de los datos, teniendo en cuenta la naturaleza, el alcance, el contexto y los propósitos del tratamiento, así como los riesgos para los derechos y libertades de las personas físicas.
+
+Además, se requiere que las organizaciones firmen contratos de confidencialidad con aquellos que manejan o tienen acceso a los datos personales, asegurando que estos datos se manejen de manera segura y de acuerdo con la ley. El incumplimiento de estas obligaciones puede acarrear sanciones ecoómicas graves. 
+
+
 ### **14. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
 
 
