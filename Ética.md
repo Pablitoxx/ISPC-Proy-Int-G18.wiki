@@ -146,6 +146,10 @@ reutilización no autorizada del código fuente de una empresa por parte de un i
 
 ### **12. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
+El instrumento legal que respalda a las empresas en casos de ciberdelincuencia a nivel internacional es el Convenio sobre la Ciberdelincuencia, también conocido como el Convenio de Budapest (2001)
+En el caso de que los datos de una base de datos sean adulterados de manera externa, este convenio proporciona un marco legal para la persecución de los responsables (teniendo en cuanta también la legislación interna de cada país) ya que Incluye la criminalización de conductas que van desde el acceso ilícito, ataques a la integridad del sistema y de los datos hasta el fraude informático y los delitos relacionados con la pornografía infantil.
+
+
 ### **13. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
 
 ### **14. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
