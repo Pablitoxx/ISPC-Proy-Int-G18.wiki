@@ -110,9 +110,39 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
 
 ### **9. Enumerar los pasos para el programa sea parte del Registro Nacional de software.**
 
+   Los pasos para que el programa sea parte del Registro Nacional de Software, son los siguientes:
+* Desarrollar el software que cumpla con los requisitos establecidos por el Registro Nacional de Software.
+* Solicitar la inscripción en el Registro Nacional de Software presentando la documentación requerida.
+* Cumplir con los procedimientos administrativos y legales establecidos por la autoridad competente.
+* Una vez revisada la documentación y verificado el cumplimiento de los requisitos, el programa será registrado y recibirá un certificado de 
+      inscripción en el Registro Nacional de Software.
+
 ### **10. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
 
+   La Ley de Propiedad Intelectual puede salvaguardar al software si el código es replicado de alguna de las siguientes formas:
+* La Ley de Propiedad Intelectual protege el software como una obra intelectual, otorgando al titular de los derechos de autor la exclusividad sobre 
+      su reproducción y distribución.
+* Si el código del software es replicado sin autorización del titular de los derechos de autor, este puede ejercer acciones legales para hacer valer 
+      sus derechos.
+* El titular de los derechos puede demandar por infracción a la Ley de Propiedad Intelectual, solicitando medidas cautelares para detener la 
+      reproducción no autorizada del software y buscando indemnización por los daños y perjuicios ocasionados.
+
 ### **11. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+
+En Argentina, la protección de los derechos de autor sobre el software se encuentra regulada por la Ley 11.723 de Propiedad Intelectual. Esta ley 
+establece que el software es considerado una obra literaria y, por tanto, está protegido por derechos de autor. Para abordar el problema de la 
+reutilización no autorizada del código fuente de una empresa por parte de un integrante del grupo, se pueden tomar las siguientes acciones legales: 
+* El primer paso es establecer claramente que el software desarrollado por los empleados es propiedad de la empresa. Según la Ley 11.723, los 
+      derechos de autor del software corresponden al empleador si el software fue desarrollado en el ámbito de la relación laboral y las tareas 
+      específicas del trabajador incluyen el desarrollo de software.
+* Enviar una carta de cese y desista al integrante del grupo que está reutilizando el código sin autorización. Esto sirve como una advertencia formal 
+      para que cesen sus acciones ilícitas.
+* Acción Judicial: Si el infractor no cesa su comportamiento, la empresa puede iniciar una acción judicial por infracción de derechos de autor. Esto 
+      puede incluir medidas cautelares para detener la distribución no autorizada del software y daños y perjuicios por el uso indebido del código.
+* Reclamación por Incumplimiento de Contrato: Si el integrante del grupo ha firmado un contrato que incluye cláusulas de confidencialidad y 
+      asignación de propiedad intelectual, la empresa puede demandar por incumplimiento de contrato.
+* Acción Penal: En casos graves, puede ser posible iniciar una acción penal por apropiación indebida de propiedad intelectual, dependiendo de la 
+      gravedad de la infracción y la evidencia disponible.
 
 ### **12. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
