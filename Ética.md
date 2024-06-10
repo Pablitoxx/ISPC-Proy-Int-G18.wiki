@@ -161,6 +161,13 @@ Además, se requiere que las organizaciones firmen contratos de confidencialidad
 
 ### **14. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
 
+En ese caso, el usuario puede recurrir a la Ley de Protección de los Datos Personales 25.326. que protege los datos personales y establece los principios, derechos y obligaciones para el correcto tratamiento de los mismos.
+
+La citada ley modifica el Código Penal y establace en el artículo 157 bis que será reprimido con la pena de prisión de un (1) mes a dos (2) años el que Ilegítimamente proporcionare o revelare a otro información registrada en un archivo o en un banco de datos personales cuyo secreto estuviere obligado a preservar por disposición de la ley. 
+
+También es menester mencionar al Código Civil y Comercial de La Nación, que reconoce el derecho a la intimidad personal y familiar, la honra, la reputación, la imagen, la identidad y los datos personales.
+
+Por lo tanto, serán el Código Penal, la ley de Protección de Datos el Código Civil los mayores instrumentos jurídicos que lo respaldaran en su reclamo. 
 
 
 
