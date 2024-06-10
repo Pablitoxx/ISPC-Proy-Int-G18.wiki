@@ -167,7 +167,7 @@ La citada ley modifica el Código Penal y establace en el artículo 157 bis que 
 
 También es menester mencionar al Código Civil y Comercial de La Nación, que reconoce el derecho a la intimidad personal y familiar, la honra, la reputación, la imagen, la identidad y los datos personales.
 
-Por lo tanto, serán el Código Penal, la ley de Protección de Datos el Código Civil los mayores instrumentos jurídicos que lo respaldaran en su reclamo. 
+Por lo tanto, serán el Código Penal, la ley de Protección de Datos el Código Civil los instrumentos jurídicos que lo respaldaran en su reclamo. 
 
 
 
