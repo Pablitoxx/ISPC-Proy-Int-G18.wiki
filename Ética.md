@@ -129,7 +129,7 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
 
 ### **11. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
-El instrumento legal específico que respaldaría a nuestra empresa en casos de reutilización no autorizada del código por parte de un integrante en un contexto internacional, incluye varias disposiciones. Aquí se detallan estos instrumentos y cómo pueden aplicarse:
+El instrumento legal específico que respaldaría a nuestra empresa en casos de reutilización no autorizada del código por parte de un integrante en un contexto internacional, según el convenio de Budapest, incluye varias disposiciones. Aquí se detallan estos instrumentos y cómo pueden aplicarse:
 
 Acceso Ilícito (Artículo 2):
 Este artículo criminaliza el acceso no autorizado a sistemas informáticos. Si el integrante accede a sistemas internos para extraer el código sin autorización, esto podría ser considerado como acceso ilícito y, por lo tanto, procesado bajo esta disposición.
