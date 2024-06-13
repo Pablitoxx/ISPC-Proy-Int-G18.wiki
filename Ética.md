@@ -129,20 +129,42 @@ Basándose en los requerimientos funcionales del proyecto y aplicando la legisla
 
 ### **11. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
-En Argentina, la protección de los derechos de autor sobre el software se encuentra regulada por la Ley 11.723 de Propiedad Intelectual. Esta ley 
-establece que el software es considerado una obra literaria y, por tanto, está protegido por derechos de autor. Para abordar el problema de la 
-reutilización no autorizada del código fuente de una empresa por parte de un integrante del grupo, se pueden tomar las siguientes acciones legales: 
-* El primer paso es establecer claramente que el software desarrollado por los empleados es propiedad de la empresa. Según la Ley 11.723, los 
-      derechos de autor del software corresponden al empleador si el software fue desarrollado en el ámbito de la relación laboral y las tareas 
-      específicas del trabajador incluyen el desarrollo de software.
-* Enviar una carta de cese y desista al integrante del grupo que está reutilizando el código sin autorización. Esto sirve como una advertencia formal 
-      para que cesen sus acciones ilícitas.
-* Acción Judicial: Si el infractor no cesa su comportamiento, la empresa puede iniciar una acción judicial por infracción de derechos de autor. Esto 
-      puede incluir medidas cautelares para detener la distribución no autorizada del software y daños y perjuicios por el uso indebido del código.
-* Reclamación por Incumplimiento de Contrato: Si el integrante del grupo ha firmado un contrato que incluye cláusulas de confidencialidad y 
-      asignación de propiedad intelectual, la empresa puede demandar por incumplimiento de contrato.
-* Acción Penal: En casos graves, puede ser posible iniciar una acción penal por apropiación indebida de propiedad intelectual, dependiendo de la 
-      gravedad de la infracción y la evidencia disponible.
+El instrumento legal específico que respaldaría a nuestra empresa en casos de reutilización no autorizada del código por parte de un integrante en un contexto internacional, incluye varias disposiciones. Aquí se detallan estos instrumentos y cómo pueden aplicarse:
+
+Acceso Ilícito (Artículo 2):
+Este artículo criminaliza el acceso no autorizado a sistemas informáticos. Si el integrante accede a sistemas internos para extraer el código sin autorización, esto podría ser considerado como acceso ilícito y, por lo tanto, procesado bajo esta disposición.
+
+Interferencia en Datos (Artículo 4):
+Este artículo sanciona la alteración, borrado o deterioro de datos informáticos sin autorización. Si el integrante modifica el código original para su uso personal, podría ser procesado bajo este artículo.
+
+Interferencia en el Sistema (Artículo 5):
+Este artículo se aplica si el uso no autorizado del código afecta el funcionamiento de los sistemas informáticos de la empresa.
+
+Uso Indebido de Dispositivos (Artículo 6):
+Este artículo aborda la creación, distribución y uso de dispositivos o programas con la intención de cometer delitos informáticos. La reutilización no autorizada del código puede involucrar herramientas que violen este artículo.
+
+Infracciones Relacionadas con la Propiedad Intelectual (Artículo 10):
+Este artículo se centra en la protección de los derechos de autor en el ambiente digital. La reutilización del código sin autorización puede constituir una infracción de derechos de autor, protegidos bajo este artículo.
+
+Responsabilidad de las Personas Jurídicas (Artículo 12):
+Este artículo establece que las entidades legales pueden ser responsables de los delitos cometidos en su beneficio por cualquier persona que ejerza una posición de autoridad en la entidad. Esto refuerza la capacidad de la empresa para actuar contra el programador.
+
+Medidas de Cooperación Internacional (Capítulos III y IV):
+Estos capítulos permiten la cooperación entre países miembros para investigar y perseguir delitos informáticos. La empresa puede solicitar la ayuda de las autoridades de otros países para hacer cumplir sus derechos.
+
+El procedimiento a seguir sería:
+
+1) Recopilación de Evidencia:
+Documentar el acceso no autorizado y la reutilización del código. Utilizar registros de acceso para reunir pruebas.
+
+2)Notificación a las Autoridades:
+Informar a las autoridades locales e internacionales de la infracción, proporcionando las pruebas recopiladas.
+
+3)Solicitud de Cooperación Internacional:
+Utilizar el Convenio de Budapest para solicitar la cooperación de otros países en la investigación y persecución del delito.
+
+Acción Legal:
+Iniciar procedimientos legales contra el infractor, tanto a nivel nacional como internacional, utilizando la legislación pertinente y las disposiciones anteriormente mencionadas.
 
 ### **12. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
