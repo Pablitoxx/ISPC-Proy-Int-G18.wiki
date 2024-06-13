@@ -154,7 +154,7 @@ Estos capítulos permiten la cooperación entre países miembros para investigar
 
 El procedimiento a seguir sería:
 
-1) Recopilación de Evidencia:
+1)Recopilación de Evidencia:
 Documentar el acceso no autorizado y la reutilización del código. Utilizar registros de acceso para reunir pruebas.
 
 2)Notificación a las Autoridades:
